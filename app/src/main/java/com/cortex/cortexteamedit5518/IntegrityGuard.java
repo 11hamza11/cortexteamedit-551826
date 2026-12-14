@@ -20,8 +20,8 @@ import javax.crypto.spec.IvParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 
 public final class IntegrityGuard {
-    private static final int M = 59;
-    private static final int[] K_PART = new int[]{229,67,89,41,30,80,16,158,161,12,179,40,118,70,57,91,140,82,198,22,69,108,186,199,186,169,63,91,162,231,39,129};
+    private static final int M = 132;
+    private static final int[] K_PART = new int[]{70,142,94,74,59,47,227,7,52,206,148,34,10,97,123,185,235,80,71,165,174,223,37,154,73,139,215,99,106,9,52,112};
     private static final String EXPECTED_SIG_HASH = "__CX_APK_SIG_SHA256__";
 
     private IntegrityGuard() {}

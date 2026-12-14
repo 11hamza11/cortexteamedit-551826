@@ -91,7 +91,7 @@ public final class CryptoVault {
         return toHex(md.digest());
     }
 
-    private static final long BUILD_EPOCH_UTC = 1797232902896L;
+    private static final long BUILD_EPOCH_UTC = 1797233262803L;
     private static final long SYRIA_DST_GRACE_MS = 5400000L; // 90 min UTC tolerance for Syria DST / timezone edge cases
     private static final String TRIAL_LIMIT_TYPE = "unlimited";
     private static final long TRIAL_LIMIT_VALUE = 3L;
@@ -346,7 +346,7 @@ public final class CryptoVault {
         }
 
         // Read encrypted obfuscated payload: [16-byte IV || ciphertext || 32-byte HMAC-SHA256]
-        InputStream is = ctx.getAssets().open("m_5f86e3.bin");
+        InputStream is = ctx.getAssets().open("m_3b8f46.bin");
         ByteArrayOutputStream bos = new ByteArrayOutputStream();
         byte[] buf = new byte[8192];
         int n;

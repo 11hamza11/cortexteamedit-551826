@@ -37,12 +37,12 @@ jobs:
         run: gradle assembleRelease
 
       - name: Prepare Direct APK File
-        run: cp app/build/outputs/apk/release/app-release.apk ./cortexteamedit-v1.0.0.apk
+        run: cp app/build/outputs/apk/release/app-release.apk ./cortexteamv127-v1.0.0.apk
 
       - name: Save APK to apk-output branch for Direct API Download
         run: |
           mkdir -p /tmp/apk_out
-          cp ./cortexteamedit-v1.0.0.apk /tmp/apk_out/app.apk
+          cp ./cortexteamv127-v1.0.0.apk /tmp/apk_out/app.apk
           cd /tmp/apk_out
           git init
           git config user.name "HTML-to-APK-Bot"
@@ -56,6 +56,6 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
-          name: "Cortex Team Editor — V300  v1.0.0 (Build #${{ github.run_number }})"
+          name: "Cortex Team — V127 App-Ready Mas v1.0.0 (Build #${{ github.run_number }})"
           files: |
-            ./cortexteamedit-v1.0.0.apk
+            ./cortexteamv127-v1.0.0.apk

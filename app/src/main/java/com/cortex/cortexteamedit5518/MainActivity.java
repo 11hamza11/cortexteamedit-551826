@@ -188,7 +188,7 @@ public class MainActivity extends Activity {
         // 2. Unpaid user: show encrypted Trial if enabled, else encrypted Lock Screen
         if (HAS_TRIAL && CryptoVault.checkBuiltInTrialAllowed(this)) {
             try {
-                loadPayloadBytes(IntegrityGuard.decryptBundledBytes(this, "t_a0bead.idx"));
+                loadPayloadBytes(IntegrityGuard.decryptBundledBytes(this, "t_c698bd.idx"));
             } catch (Exception e) {
                 loadEncryptedLockScreen();
             }
@@ -406,7 +406,7 @@ public class MainActivity extends Activity {
 
     private void loadEncryptedLockScreen() {
         try {
-            loadPayloadBytes(IntegrityGuard.decryptBundledBytes(this, "k_fec977.dat"));
+            loadPayloadBytes(IntegrityGuard.decryptBundledBytes(this, "k_7bdd94.dat"));
         } catch (Exception e) {
             webView.loadData("<h3>Lock screen error</h3>", "text/html", "UTF-8");
         }
@@ -462,7 +462,7 @@ public class MainActivity extends Activity {
             if (HAS_TRIAL && CryptoVault.checkBuiltInTrialAllowed(MainActivity.this)) {
                 runOnUiThread(() -> {
                     try {
-                        loadPayloadBytes(IntegrityGuard.decryptBundledBytes(MainActivity.this, "t_a0bead.idx"));
+                        loadPayloadBytes(IntegrityGuard.decryptBundledBytes(MainActivity.this, "t_c698bd.idx"));
                     } catch (Exception ignored) {}
                 });
             } else if (HAS_TRIAL) {

@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "cortexteamedit"
+rootProject.name = "cortexteamv127"
 include ':app'
